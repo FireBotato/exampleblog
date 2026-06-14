@@ -1,4 +1,4 @@
-baseURL = "https://omar-blog.pages.dev/"
+baseURL = "https://exampleblog.pages.dev/"
 languageCode = "en-us"
 title = "blog example"
 theme = "risotto"
